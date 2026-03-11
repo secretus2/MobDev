@@ -3,7 +3,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="16dp"
+    android:background="#FFFFFF">
 
     <TextView
         android:id="@+id/welcomeTextView"
@@ -25,19 +26,13 @@
         android:layout_marginBottom="24dp"/>
 
     <Button
-        android:id="@+id/changeTextButton"
+        android:id="@+id/buttonInFirst"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_marginTop="12dp"
         android:layout_marginBottom="8dp"
-        android:text="@string/change_text_button"/>
-
-    <Button
-        android:id="@+id/showToastButton"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="@string/show_toast_button" />
+        android:text="@string/button_in_first"
+        android:backgroundTint="@android:color/darker_gray"/>
 
 </LinearLayout>
