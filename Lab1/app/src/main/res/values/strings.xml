@@ -6,4 +6,14 @@
     <string name="main_text">Это основной текст фрагмента</string>
     <string name="toast_message">Toast сообщение</string>
     <string name="text_changed">Текст изменен!</string>
+
+    <!-- Для заголовков новых экранов -->
+    <string name="title_linear">Чат (LinearLayout)</string>
+    <string name="title_constraint">Чат (ConstraintLayout)</string>
+    <string name="title_frame">Просмотрщик (FrameLayout)</string>
+
+    <!-- Для чата -->
+    <string name="hint_message">Введите сообщение</string>
+    <string name="button_send">Отправить</string>
+    <string name="sample_message">Привет! Это пример сообщения. Прокрутите вниз, чтобы увидеть больше.\nЕще одно сообщение.\nИ еще.\nСкоро будет скролл.\nПоследнее сообщение для примера.</string>
 </resources>

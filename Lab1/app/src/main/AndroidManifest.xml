@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyFirstApp">
         <activity
+            android:name=".FrameImageViewerActivity"
+            android:exported="false"
+            android:label="@string/title_frame" />
+        <activity
+            android:name=".ConstraintChatActivity"
+            android:exported="false"
+            android:label="@string/title_constraint" />
+        <activity
+            android:name=".LinearChatActivity"
+            android:exported="false"
+            android:label="@string/title_linear" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

@@ -1,5 +1,6 @@
 package com.example.myfirstapp;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -8,7 +9,6 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.FragmentManager;
-import android.os.Bundle;
 import com.example.myfirstapp.fragments.MainFragment;
 
 public class MainActivity extends AppCompatActivity {
@@ -30,5 +30,8 @@ public class MainActivity extends AppCompatActivity {
                     .replace(R.id.container, new MainFragment())
                     .commit();
         }
+        Intent intent = new Intent(this, FrameImageViewerActivity.class);
+        startActivity(intent);
+        finish();
     }
 }

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- ScrollView занимает всё свободное место (weight=1) -->
+    <!-- ДОБАВЛЕН id scrollView -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/messagesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/chat_message_padding">
+
+            <!-- Несколько TextView для имитации сообщений -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/chat_message_margin"
+                android:background="#E0E0E0"
+                android:padding="@dimen/chat_input_padding"
+                android:text="@string/sample_message" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/chat_message_margin"
+                android:background="#E0E0E0"
+                android:padding="@dimen/chat_input_padding"
+                android:text="@string/sample_message" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/chat_message_margin"
+                android:background="#E0E0E0"
+                android:padding="@dimen/chat_input_padding"
+                android:text="@string/sample_message" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/chat_message_margin"
+                android:background="#E0E0E0"
+                android:padding="@dimen/chat_input_padding"
+                android:text="@string/sample_message" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/chat_message_margin"
+                android:background="#E0E0E0"
+                android:padding="@dimen/chat_input_padding"
+                android:text="@string/sample_message" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Нижняя панель: поле ввода + кнопка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/chat_input_padding">
+
+        <!-- Поле ввода с весом 1, чтобы занять всё свободное место -->
+        <EditText
+            android:id="@+id/inputMessageLinear"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:hint="@string/hint_message"
+            android:padding="@dimen/chat_input_padding" />
+
+        <!-- Кнопка с фиксированной шириной из dimens.xml -->
+        <Button
+            android:id="@+id/sendButtonLinear"
+            android:layout_width="@dimen/button_width"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/button_send"
+            android:textSize="@dimen/button_text_size"/>
+
+    </LinearLayout>
+
+</LinearLayout>
