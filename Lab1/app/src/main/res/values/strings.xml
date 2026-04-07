@@ -1,9 +1,11 @@
 <resources>
     <string name="app_name">MyFirstApp</string>
-    <string name="welcome_text">Добро пожаловать!</string>
-    <string name="change_text_button">Изменить текст</string>
-    <string name="show_toast_button">Показать Toast</string>
-    <string name="main_text">Это основной текст фрагмента</string>
-    <string name="toast_message">Toast сообщение</string>
-    <string name="text_changed">Текст изменен!</string>
+    <string name="user_name_hint">Введите ваше имя</string>
+    <string name="open_second_activity">Открыть Activity 2</string>
+    <string name="selected_date">Выбранная дата: </string>
+    <string name="date_not_selected">Дата не выбрана</string>
+    <string name="ok_button">OK</string>
+    <string name="open_play_market">Открыть Play Market</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="select_image">Выбрать картинку</string>
 </resources>
