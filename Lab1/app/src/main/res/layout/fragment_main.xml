@@ -5,39 +5,34 @@
     android:orientation="vertical"
     android:padding="16dp">
 
+    <!-- Ваши существующие TextView -->
     <TextView
         android:id="@+id/welcomeTextView"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="128dp"
+        android:gravity="center_horizontal"
         android:text="@string/welcome_text"
-        android:textSize="24sp"
-        android:layout_gravity="center"
-        android:layout_marginTop="240dp"
-        android:layout_marginBottom="16dp"/>
+        android:textSize="24sp"/>
 
-    <TextView
-        android:id="@+id/mainTextView"
-        android:layout_width="wrap_content"
+    <!-- Кнопки навигации -->
+    <Button
+        android:id="@+id/btnLinearChat"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/main_text"
-        android:textSize="18sp"
-        android:layout_gravity="center"
-        android:layout_marginBottom="24dp"/>
+        android:text="@string/title_linear"
+        android:layout_marginTop="16dp"/>
 
     <Button
-        android:id="@+id/changeTextButton"
-        android:layout_width="wrap_content"
+        android:id="@+id/btnConstraintChat"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:layout_marginTop="12dp"
-        android:layout_marginBottom="8dp"
-        android:text="@string/change_text_button"/>
+        android:text="@string/title_constraint"/>
 
     <Button
-        android:id="@+id/showToastButton"
-        android:layout_width="wrap_content"
+        android:id="@+id/btnFrameViewer"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="@string/show_toast_button" />
+        android:text="@string/title_frame"/>
 
 </LinearLayout>
